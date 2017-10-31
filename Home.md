@@ -37,4 +37,4 @@ ix)The user can press the save button in order to save the place and the places 
 ![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB9/blob/master/DOCUMENTATION/Screenshot%20(211).png?raw=true)
 
 x)The user can view the saved videos by pressing the view saved videos buttons below:
-![]https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB9/blob/master/DOCUMENTATION/Screenshot%20(212).png?raw=true)
+![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB9/blob/master/DOCUMENTATION/Screenshot%20(212).png?raw=true)
